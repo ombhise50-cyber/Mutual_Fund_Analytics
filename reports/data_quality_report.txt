@@ -1,0 +1,11 @@
+MUTUAL FUND DATA QUALITY REPORT
+========================================
+Fund master records: 40
+NAV history records: 46000
+Unique fund master codes: 40
+Matched AMFI codes: 40
+Missing AMFI codes: 0
+Duplicate fund master codes: 0
+Missing fund master values: 0
+Missing NAV values: 0
+Missing code list: []
