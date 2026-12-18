@@ -1,0 +1,165 @@
+DAY 2 DATA CLEANING REPORT
+Total CSV files processed: 16
+Database: mutual_fund_analytics.db
+=============================================
+
+
+File: 01_fund_master.csv
+Original rows: 40
+Cleaned rows: 40
+Original columns: 15
+Cleaned columns: 15
+Duplicate rows removed: 0
+Missing values remaining: 0
+SQLite table: 01_fund_master
+---------------------------------------------
+
+File: 02_nav_history.csv
+Original rows: 46000
+Cleaned rows: 46000
+Original columns: 3
+Cleaned columns: 3
+Duplicate rows removed: 0
+Missing values remaining: 0
+SQLite table: 02_nav_history
+---------------------------------------------
+
+File: 03_aum_by_fund_house.csv
+Original rows: 90
+Cleaned rows: 90
+Original columns: 5
+Cleaned columns: 5
+Duplicate rows removed: 0
+Missing values remaining: 0
+SQLite table: 03_aum_by_fund_house
+---------------------------------------------
+
+File: 04_monthly_sip_inflows.csv
+Original rows: 48
+Cleaned rows: 48
+Original columns: 6
+Cleaned columns: 6
+Duplicate rows removed: 0
+Missing values remaining: 12
+SQLite table: 04_monthly_sip_inflows
+---------------------------------------------
+
+File: 05_category_inflows.csv
+Original rows: 144
+Cleaned rows: 144
+Original columns: 3
+Cleaned columns: 3
+Duplicate rows removed: 0
+Missing values remaining: 0
+SQLite table: 05_category_inflows
+---------------------------------------------
+
+File: 06_industry_folio_count.csv
+Original rows: 21
+Cleaned rows: 21
+Original columns: 6
+Cleaned columns: 6
+Duplicate rows removed: 0
+Missing values remaining: 0
+SQLite table: 06_industry_folio_count
+---------------------------------------------
+
+File: 07_scheme_performance.csv
+Original rows: 40
+Cleaned rows: 40
+Original columns: 19
+Cleaned columns: 19
+Duplicate rows removed: 0
+Missing values remaining: 0
+SQLite table: 07_scheme_performance
+---------------------------------------------
+
+File: 08_investor_transactions.csv
+Original rows: 32778
+Cleaned rows: 32778
+Original columns: 13
+Cleaned columns: 13
+Duplicate rows removed: 0
+Missing values remaining: 0
+SQLite table: 08_investor_transactions
+---------------------------------------------
+
+File: 09_portfolio_holdings.csv
+Original rows: 322
+Cleaned rows: 322
+Original columns: 8
+Cleaned columns: 8
+Duplicate rows removed: 0
+Missing values remaining: 0
+SQLite table: 09_portfolio_holdings
+---------------------------------------------
+
+File: 10_benchmark_indices.csv
+Original rows: 8050
+Cleaned rows: 8050
+Original columns: 3
+Cleaned columns: 3
+Duplicate rows removed: 0
+Missing values remaining: 0
+SQLite table: 10_benchmark_indices
+---------------------------------------------
+
+File: Axis_Bluechip_live_nav.csv
+Original rows: 3700
+Cleaned rows: 3700
+Original columns: 4
+Cleaned columns: 4
+Duplicate rows removed: 0
+Missing values remaining: 0
+SQLite table: axis_bluechip_live_nav
+---------------------------------------------
+
+File: HDFC_Top_100_live_nav.csv
+Original rows: 3228
+Cleaned rows: 3228
+Original columns: 4
+Cleaned columns: 4
+Duplicate rows removed: 0
+Missing values remaining: 0
+SQLite table: hdfc_top_100_live_nav
+---------------------------------------------
+
+File: ICICI_Bluechip_live_nav.csv
+Original rows: 3443
+Cleaned rows: 3443
+Original columns: 4
+Cleaned columns: 4
+Duplicate rows removed: 0
+Missing values remaining: 0
+SQLite table: icici_bluechip_live_nav
+---------------------------------------------
+
+File: Kotak_Bluechip_live_nav.csv
+Original rows: 3437
+Cleaned rows: 3437
+Original columns: 4
+Cleaned columns: 4
+Duplicate rows removed: 0
+Missing values remaining: 0
+SQLite table: kotak_bluechip_live_nav
+---------------------------------------------
+
+File: Nippon_Large_Cap_live_nav.csv
+Original rows: 3434
+Cleaned rows: 3434
+Original columns: 4
+Cleaned columns: 4
+Duplicate rows removed: 0
+Missing values remaining: 0
+SQLite table: nippon_large_cap_live_nav
+---------------------------------------------
+
+File: SBI_Bluechip_live_nav.csv
+Original rows: 3371
+Cleaned rows: 3371
+Original columns: 4
+Cleaned columns: 4
+Duplicate rows removed: 0
+Missing values remaining: 0
+SQLite table: sbi_bluechip_live_nav
+---------------------------------------------

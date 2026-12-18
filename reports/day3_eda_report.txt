@@ -1,0 +1,52 @@
+MUTUAL FUND EDA REPORT
+==================================================
+Total schemes: 40
+Fund houses: 10
+Categories: 2
+Sub-categories: 12
+
+Latest AUM reporting date: 2025-12-31
+Top fund houses by latest AUM:
+         fund_house  aum_crore
+    SBI Mutual Fund    1250000
+ICICI Prudential MF    1074000
+   HDFC Mutual Fund     930000
+    Nippon India MF     700000
+  Kotak Mahindra MF     580000
+
+Average monthly SIP inflow: 19577.52 crore
+
+Category-wise total net inflows:
+category
+Liquid               451275.0
+Sectoral/Thematic    103829.0
+Flexi Cap             63989.0
+Large & Mid Cap       57752.0
+Short Duration        55530.0
+Mid Cap               55312.0
+Small Cap             46596.0
+Hybrid                38868.0
+Large Cap             25633.0
+Value/Contra          16980.0
+Gilt                  10395.0
+ELSS                   6080.0
+
+Top 10 schemes by 3-year return:
+                                       scheme_name  return_3yr_pct
+        SBI Small Cap Fund - Regular Plan - Growth           23.39
+         SBI Small Cap Fund - Direct Plan - Growth           23.14
+            ABSL Small Cap Fund - Regular - Growth           22.38
+            Axis Small Cap Fund - Regular - Growth           20.98
+    Nippon India Small Cap Fund - Regular - Growth           20.15
+             DSP Small Cap Fund - Regular - Growth           20.08
+     Kotak Emerging Equity Fund - Regular - Growth           18.23
+          ICICI Pru Midcap Fund - Regular - Growth           18.08
+                DSP Midcap Fund - Regular - Growth           17.16
+HDFC Mid-Cap Opportunities Fund - Regular - Growth           16.58
+
+Total investor transactions: 32778
+Transaction types:
+transaction_type
+SIP           19716
+Lumpsum        8095
+Redemption     4967
