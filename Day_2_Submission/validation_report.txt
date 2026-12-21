@@ -1,0 +1,19 @@
+Source rows vs cleaned rows
+01_fund_master: source=40 cleaned=40
+02_nav_history: source=46000 cleaned=84931
+03_aum_by_fund_house: source=90 cleaned=90
+04_monthly_sip_inflows: source=48 cleaned=48
+05_category_inflows: source=144 cleaned=144
+06_industry_folio_count: source=21 cleaned=21
+07_scheme_performance: source=40 cleaned=40
+08_investor_transactions: source=32778 cleaned=32778
+09_portfolio_holdings: source=322 cleaned=322
+10_benchmark_indices: source=8050 cleaned=8050
+
+SQLite table row counts
+dim_fund: 40
+dim_date: 5099
+fact_nav: 84931
+fact_transactions: 32778
+fact_performance: 40
+fact_aum: 90
