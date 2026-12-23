@@ -1,0 +1,10 @@
+1. The NAV history contains 40 distinct schemes and 46,000 daily observations.
+2. The monthly SIP dataset records 48 months; the highest monthly inflow was ₹31,002 crore in Dec 2025.
+3. Across the SIP series, active SIP accounts ranged from 4.91 crore to 9.35 crore.
+4. The largest fund-house AUM observation was SBI Mutual Fund at ₹1,250,000 crore.
+5. The highest net category inflow observation was Liquid at ₹41,952 crore.
+6. Total folios moved from 13.26 crore in Jan 2022 to 26.12 crore in Dec 2025.
+7. The largest SIP transaction amount by state was recorded in Madhya Pradesh.
+8. The largest SIP transaction amount by age group was recorded for 26-35.
+9. The most common gender label in transaction records was Male.
+10. The largest aggregate sector weight in the holdings dataset was Banking (652.26 summed weight points).
