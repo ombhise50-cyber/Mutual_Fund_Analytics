@@ -1,0 +1,16 @@
+MUTUAL FUND ANALYTICS - ETL VALIDATION REPORT
+=======================================================
+Database: C:\Users\User\Documents\data_analyst_training\Mutual_Fund_Analytics\data\processed\etl_output.db
+
+dim_fund: 40 rows
+dim_date: 3967 rows
+fact_nav: 60158 rows
+fact_transactions: 32778 rows
+fact_performance: 40 rows
+fact_aum: 90 rows
+
+Foreign key errors: 0
+ETL status: PASSED
+
+Source staging tables were also created.
+NAV observations were not forward-filled.
